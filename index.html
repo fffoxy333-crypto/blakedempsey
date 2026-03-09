@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>Support</title>
+
+<style>
+
+body{
+background:#0b1a2a;
+color:white;
+font-family:Arial;
+text-align:center;
+padding:40px;
+}
+
+.container{
+max-width:900px;
+margin:auto;
+}
+
+.wallet{
+background:#13263c;
+padding:15px;
+border-radius:8px;
+margin-top:20px;
+word-wrap:break-word;
+}
+
+img{
+max-width:100%;
+margin-top:20px;
+border-radius:8px;
+}
+
+button{
+background:#2cd4ff;
+border:none;
+padding:10px 20px;
+margin-top:10px;
+border-radius:6px;
+cursor:pointer;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Support</h1>
+
+<p>If you'd like to support this project you can send Monero:</p>
+
+<div class="wallet" id="wallet">
+86ueCq4FpSPV6927wDDAvLAkPWp1mJpJ5XHgjG1z5XXPWWJ4ojuHJ7rekN3sciiZSbQiWUjpYjHkfQQFPFqZ2BqKDMLpWdr
+</div>
+
+<button onclick="copyWallet()">Copy Address</button>
+
+<img src="image1.jpg">
+<img src="image2.jpg">
+
+</div>
+
+<script>
+
+function copyWallet(){
+const wallet=document.getElementById("wallet").innerText
+navigator.clipboard.writeText(wallet)
+alert("Wallet address copied")
+}
+
+</script>
+
+</body>
+
+</html>
